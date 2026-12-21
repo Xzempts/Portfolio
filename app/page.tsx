@@ -581,8 +581,12 @@ export default function Home() {
                 </Reveal>
               ))}
 
-              <Reveal delay={education.length * 120} as="article" className="pointer-events-auto">
-                <p className="text-[11px] uppercase tracking-[0.25em] text-ice-400 mb-3 mt-2">
+              <Reveal
+                delay={education.length * 120}
+                as="article"
+                className="relative rounded-2xl bg-ink-1/75 backdrop-blur-md border border-ink-3 p-6 sm:p-8 pointer-events-auto shadow-[0_8px_40px_-20px_rgba(0,0,0,0.6)]"
+              >
+                <p className="text-[11px] uppercase tracking-[0.25em] text-ice-400 mb-3">
                   {t("education.courseworkTitle")}
                 </p>
                 <div className="flex flex-wrap gap-1.5">
