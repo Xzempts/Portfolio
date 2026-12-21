@@ -24,15 +24,15 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://mohammadebrahim.com"),
-  title: "Mohammad Ebrahim — Cyber Security Analyst",
+  title: "Mohammad Ebrahim — Cybersecurity Researcher",
   description:
-    "Portfolio of Mohammad Ebrahim — Cyber Security Analyst. Vulnerability research, reverse engineering, and offensive security, featuring an interactive 3D scene built with Next.js and React Three Fiber.",
+    "Portfolio of Mohammad Ebrahim — Cybersecurity Researcher. Vulnerability research, reverse engineering, and offensive security, featuring an interactive 3D scene built with Next.js and React Three Fiber.",
   authors: [{ name: "Mohammad Ebrahim" }],
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: "Mohammad Ebrahim — Cyber Security Analyst",
+    title: "Mohammad Ebrahim — Cybersecurity Researcher",
     description:
       "Vulnerability research, reverse engineering, and offensive security. Interactive 3D portfolio built with Next.js and React Three Fiber.",
     url: "https://mohammadebrahim.com",
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Mohammad Ebrahim — Cyber Security Analyst",
+    title: "Mohammad Ebrahim — Cybersecurity Researcher",
     description:
       "Vulnerability research, reverse engineering, and offensive security. Interactive 3D portfolio.",
   },
