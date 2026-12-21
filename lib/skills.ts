@@ -1,18 +1,18 @@
 import {
-  siArchlinux,
+  siArduino,
   siBurpsuite,
-  siCisco,
+  siC,
+  siCplusplus,
   siCss,
   siElastic,
   siGnubash,
   siHtml5,
-  siKalilinux,
+  siLinux,
   siMetasploit,
   siMysql,
+  siPfsense,
   siPython,
   siSnort,
-  siVirtualbox,
-  siVmware,
   siWireshark,
 } from "simple-icons";
 
@@ -30,7 +30,9 @@ export type SkillIcon = {
 export const SKILLS_GRID: readonly (readonly SkillIcon[])[] = [
   [siPython, siGnubash, siMysql, siHtml5, siCss],
   [siMetasploit, siBurpsuite, siWireshark, siSnort, siElastic],
-  [siKalilinux, siArchlinux, siCisco, siVmware, siVirtualbox],
+  // pfSense's brand hex (#212121) is near-black and vanishes on the dark
+  // keycaps/cards, so it renders in a lifted slate instead.
+  [{ ...siPfsense, hex: "B0BEC5" }, siLinux, siC, siCplusplus, siArduino],
 ] as const;
 
 export const SKILLS_FLAT: readonly SkillIcon[] = SKILLS_GRID.flat();
