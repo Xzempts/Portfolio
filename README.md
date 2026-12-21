@@ -193,7 +193,6 @@ This project is open source and available under the [MIT License](LICENSE).
 **Mohammad Ebrahim** — Cyber Security Researcher
 
 - Email: msackran@umich.edu
-- Phone: 734.883.2142
 - Location: Ypsilanti, MI
 
 Résumé content is rendered from `public/cv.pdf`. To update the portfolio, edit

@@ -102,7 +102,6 @@ export const DICT = {
     },
     copyEmail: { es: "Copiar email", en: "Copy email" },
     openMail: { es: "Abrir mail", en: "Open mailto" },
-    call: { es: "Llamar", en: "Call" },
     emailToast: { es: "Email copiado", en: "Email copied" },
     footer: {
       es: "© 2026 Mohammad Ebrahim. Todos los derechos reservados.",
