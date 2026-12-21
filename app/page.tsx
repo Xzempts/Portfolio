@@ -57,7 +57,7 @@ const projects: Project[] = [
       en: "Reverse-engineering the RAR parsing stack surfaced four security issues in WinRAR, all responsibly disclosed to RARLAB. The headline finding is a stack-exhaustion crash in UnRAR.dll (CVSS 4.0: 8.7, High) triggered by crafted RAR archives, backed by a reproducible proof-of-concept. RARLAB fixed the issues and publicly credited me by name in the WinRAR 7.30 security release notes.",
     },
     media: ["/projects/winrar/cover.png"],
-    highlights: ["python", "gnubash", "virtualbox"],
+    highlights: ["python", "c", "cplusplus"],
     badge: { es: "Acreditado en WinRAR 7.30", en: "Credited in WinRAR 7.30" },
     align: "left",
     section: "project1",
@@ -100,7 +100,6 @@ const projects: Project[] = [
       "Metasploit",
       "Burp Suite",
       "Wireshark",
-      "Kali Linux",
     ],
     desc: {
       es: "Competí con Wolvsec y ganamos el 1er puesto en la competición de MISEC, conectando con profesionales en conferencias como MISEC y DEFCON.",
@@ -111,7 +110,7 @@ const projects: Project[] = [
       en: "As part of Wolvsec, we took first place at the MISEC competition through strong teamwork and problem-solving under pressure, spanning web, forensics, networking, and exploitation challenges. The community also connected me with industry professionals at conferences like MISEC and DEFCON.",
     },
     media: ["/projects/wolvsec/cover.png"],
-    highlights: ["metasploit", "burpsuite", "wireshark", "kalilinux"],
+    highlights: ["metasploit", "burpsuite", "wireshark"],
     badge: { es: "1er puesto", en: "1st place" },
     align: "left",
     section: "project3",
@@ -216,7 +215,7 @@ const coursework: Localised[] = [
   { es: "Gestión y Seguridad de Bases de Datos", en: "Database Management & Security" },
   { es: "Protección del Perímetro de Red — CCNA Security", en: "Network Perimeter Protection — CCNA Security" },
   { es: "Introducción a la Seguridad de Redes — Security+", en: "Introduction to Network Security — Security+" },
-  { es: "Invoke RE — Curso de introducción a Binary Ninja (IMBT)", en: "Invoke RE — Introduction to Binary Ninja Course (IMBT)" },
+  { es: "Invoke RE — Clasificación de binarios de malware, Binary Ninja (IMBT)", en: "Invoke RE — Malware Binary Triage, Binary Ninja (IMBT)" },
 ];
 
 function pick<T>(loc: { es: T; en: T }, lang: Lang): T {

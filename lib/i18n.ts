@@ -150,25 +150,25 @@ export const DICT = {
         es: "Cazando amenazas entre los logs (ELK & Security Onion).",
         en: "Hunting threats across the logs (ELK & Security Onion).",
       },
-      kalilinux: {
-        es: "La caja de herramientas ofensiva, todo incluido.",
-        en: "The offensive toolbox, batteries included.",
+      pfsense: {
+        es: "El cortafuegos que vigila el perímetro del laboratorio.",
+        en: "The firewall watching the lab perimeter.",
       },
-      archlinux: {
-        es: "Uso Arch, por cierto — y es mi día a día.",
-        en: "I use Arch, btw — and I daily-drive it.",
+      linux: {
+        es: "Administración de servidores Windows y Linux.",
+        en: "Windows & Linux server administration.",
       },
-      cisco: {
-        es: "Donde aprendí cómo se enrutan los paquetes (Packet Tracer).",
-        en: "Where I learned how packets really route (Packet Tracer).",
+      c: {
+        es: "Aprendiendo C — cada vez más cerca del metal.",
+        en: "Currently learning C — getting closer to the metal.",
       },
-      vmware: {
-        es: "Cámara de detonación para muestras peligrosas.",
-        en: "Detonation chamber for nasty samples.",
+      cplusplus: {
+        es: "Del reversing de DLLs al firmware embebido.",
+        en: "From DLL reversing to embedded firmware.",
       },
-      virtualbox: {
-        es: "Snapshot, rómpelo, revierte.",
-        en: "Snapshot, break it, roll back.",
+      arduino: {
+        es: "RTOS, JTAG, SWD, UART, SPI, I2C — mi siguiente frontera.",
+        en: "RTOS, JTAG, SWD, UART, SPI, I2C — my next frontier.",
       },
     },
   },
