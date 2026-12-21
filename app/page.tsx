@@ -31,37 +31,36 @@ type Project = ProjectDetail & {
     | "project1"
     | "project2"
     | "project3"
-    | "project4"
-    | "project5";
+    | "project4";
 };
 
 const projects: Project[] = [
   {
     num: "01",
     name: {
-      es: "Investigación de vulnerabilidad en UnRAR.dll de WinRAR",
-      en: "WinRAR UnRAR.dll Vulnerability Research",
+      es: "Investigación de seguridad en WinRAR",
+      en: "WinRAR Security Research",
     },
     stack: [
       "C / C++",
       "UnRAR.dll",
-      "IDA Pro",
-      "WinDbg",
       "Binary Ninja",
+      "x64dbg",
+      "dnSpy",
       "Python",
       "RAR",
     ],
     desc: {
-      es: "Descubrí una vulnerabilidad de agotamiento de pila (CVSS 8.7, alta) en UnRAR.dll de WinRAR y la divulgué de forma responsable a RARLAB.",
-      en: "Discovered a high-severity (CVSS 8.7) stack-exhaustion vulnerability in WinRAR's UnRAR.dll and responsibly disclosed it to RARLAB.",
+      es: "Descubrí y divulgué de forma responsable cuatro problemas de seguridad a RARLAB, incluido un crash de agotamiento de pila en UnRAR.dll (CVSS 4.0: 8.7, alto). Acreditado públicamente por nombre en las notas de seguridad de WinRAR 7.30.",
+      en: "Discovered and responsibly disclosed four security issues to RARLAB, including a stack-exhaustion crash in UnRAR.dll (CVSS 4.0: 8.7, High). Publicly credited by name in the WinRAR 7.30 security release notes.",
     },
     details: {
-      es: "Mediante ingeniería inversa de UnRAR.dll (IDA Pro, WinDbg y Binary Ninja) encontré una vulnerabilidad de agotamiento de pila (CVSS 8.7, alta) que se dispara con archivos RAR manipulados. Construí una prueba de concepto reproducible que provoca el crash de forma fiable y realicé una divulgación responsable a RARLAB, que confirmó el problema. Asignación de CVE pendiente.",
-      en: "By reverse-engineering UnRAR.dll (IDA Pro, WinDbg, and Binary Ninja) I found a stack-exhaustion vulnerability (CVSS 8.7, High) triggered by crafted RAR archives. I built a reproducible proof-of-concept that crashes the parser reliably and responsibly disclosed it to RARLAB, who confirmed the issue. CVE assignment pending.",
+      es: "La ingeniería inversa de la pila de parseo de RAR destapó cuatro problemas de seguridad en WinRAR, divulgados de forma responsable a RARLAB. El hallazgo principal es un crash de agotamiento de pila en UnRAR.dll (CVSS 4.0: 8.7, alto) que se dispara con archivos RAR manipulados, con una prueba de concepto reproducible. RARLAB corrigió los problemas y me acreditó públicamente por nombre en las notas de seguridad de WinRAR 7.30.",
+      en: "Reverse-engineering the RAR parsing stack surfaced four security issues in WinRAR, all responsibly disclosed to RARLAB. The headline finding is a stack-exhaustion crash in UnRAR.dll (CVSS 4.0: 8.7, High) triggered by crafted RAR archives, backed by a reproducible proof-of-concept. RARLAB fixed the issues and publicly credited me by name in the WinRAR 7.30 security release notes.",
     },
     media: ["/projects/winrar/cover.png"],
     highlights: ["python", "gnubash", "virtualbox"],
-    badge: { es: "CVE pendiente", en: "CVE pending" },
+    badge: { es: "Acreditado en WinRAR 7.30", en: "Credited in WinRAR 7.30" },
     align: "left",
     section: "project1",
   },
@@ -106,12 +105,12 @@ const projects: Project[] = [
       "Kali Linux",
     ],
     desc: {
-      es: "Competí con Wolvsec y ganamos el 1er puesto en la competición de MISEC, conectando con profesionales en conferencias como DEFCON.",
-      en: "Competed with Wolvsec to win 1st place at the MISEC competition, connecting with professionals at conferences like DEFCON.",
+      es: "Competí con Wolvsec y ganamos el 1er puesto en la competición de MISEC, conectando con profesionales en conferencias como MISEC y DEFCON.",
+      en: "Competed with Wolvsec to win 1st place at the MISEC competition, connecting with professionals at conferences like MISEC and DEFCON.",
     },
     details: {
-      es: "Como parte de Wolvsec conseguimos el primer puesto en la competición de MISEC gracias a un trabajo en equipo sólido y a la resolución de problemas bajo presión, cubriendo web, forense, redes y explotación. La comunidad también me llevó a conectar con profesionales del sector en conferencias como DEFCON.",
-      en: "As part of Wolvsec, we took first place at the MISEC competition through strong teamwork and problem-solving under pressure, spanning web, forensics, networking, and exploitation challenges. The community also connected me with industry professionals at conferences like DEFCON.",
+      es: "Como parte de Wolvsec conseguimos el primer puesto en la competición de MISEC gracias a un trabajo en equipo sólido y a la resolución de problemas bajo presión, cubriendo web, forense, redes y explotación. La comunidad también me llevó a conectar con profesionales del sector en conferencias como MISEC y DEFCON.",
+      en: "As part of Wolvsec, we took first place at the MISEC competition through strong teamwork and problem-solving under pressure, spanning web, forensics, networking, and exploitation challenges. The community also connected me with industry professionals at conferences like MISEC and DEFCON.",
     },
     media: ["/projects/wolvsec/cover.png"],
     highlights: ["metasploit", "burpsuite", "wireshark", "kalilinux"],
@@ -121,32 +120,6 @@ const projects: Project[] = [
   },
   {
     num: "04",
-    name: {
-      es: "Zerobit Crypto Bot",
-      en: "Zerobit Crypto Bot",
-    },
-    stack: [
-      "Python",
-      "Machine Learning",
-      "pandas",
-      "Perpetual Futures",
-      "Backtesting",
-    ],
-    desc: {
-      es: "Bot de trading que usa ML para filtrar más de 600 estrategias e indicadores y operar futuros perpetuos.",
-      en: "A trading bot that uses ML to filter through 600+ strategies and indicators to trade perpetual futures.",
-    },
-    details: {
-      es: "Zerobit aplica machine learning para cribar más de 600 estrategias e indicadores y quedarse con las señales con expectativa positiva, ejecutando después operaciones de futuros perpetuos. Incluye backtesting sobre datos históricos y gestión de riesgo para acotar el drawdown.",
-      en: "Zerobit applies machine learning to sift through 600+ strategies and indicators, keeping only the signals with positive expectancy before executing perpetual-futures trades. It includes backtesting over historical data and risk management to cap drawdown.",
-    },
-    media: ["/projects/zerobit/cover.png"],
-    highlights: ["python", "elastic"],
-    align: "right",
-    section: "project4",
-  },
-  {
-    num: "05",
     name: {
       es: "Hackathon 2marines — Agente de IA",
       en: "2marines Hackathon — AI Agent",
@@ -162,8 +135,8 @@ const projects: Project[] = [
     },
     media: ["/projects/2marines/cover.png"],
     highlights: ["python", "gnubash"],
-    align: "left",
-    section: "project5",
+    align: "right",
+    section: "project4",
   },
 ];
 
@@ -177,34 +150,6 @@ const experiences: Array<{
   stack: string[];
 }> = [
   {
-    role: { es: "Aprendiz de Ciberseguridad", en: "Cyber Security Apprentice" },
-    company: "Pearl Consulting Group",
-    period: { es: "Sep 2026 — Presente", en: "Sep 2026 — Present" },
-    location: { es: "Chicago, IL", en: "Chicago, IL" },
-    summary: {
-      es: "Evalúo cómo las empresas pueden adoptar herramientas de IA sin abrir nuevas superficies de ataque, alineando los controles con marcos reconocidos.",
-      en: "Assessing how enterprises can adopt AI tooling without opening new attack surface, aligning controls to recognised frameworks.",
-    },
-    bullets: [
-      {
-        es: "Evalué herramientas de IA empresariales (Copilot, Claude, Wrike) frente a inyección de prompts, fuga de datos y riesgos de permisos/agentes.",
-        en: "Assessed enterprise AI tools (Copilot, Claude, Wrike) for prompt injection, data leakage, and permission/agent risks.",
-      },
-      {
-        es: "Recomendé controles de seguridad alineados con NIST AI RMF, ISO 42001 y OWASP.",
-        en: "Recommended security controls aligned with NIST AI RMF, ISO 42001, and OWASP.",
-      },
-    ],
-    stack: [
-      "NIST AI RMF",
-      "ISO 42001",
-      "OWASP",
-      "Prompt Injection",
-      "Copilot",
-      "Claude",
-    ],
-  },
-  {
     role: { es: "Fundador", en: "Founder" },
     company: "Dementia & Parkinson's Home Care",
     period: { es: "Ene 2022 — Presente", en: "Jan 2022 — Present" },
@@ -216,11 +161,11 @@ const experiences: Array<{
     bullets: [
       {
         es: "Fundé una agencia de cuidado a domicilio no médica.",
-        en: "Founded a non-medical home care agency.",
+        en: "Founded a non-medical home-care agency.",
       },
       {
-        es: "Diseñé y desarrollé de principio a fin su aplicación en Flutter.",
-        en: "Designed and built its custom Flutter application end to end.",
+        es: "Construí su aplicación Flutter a medida para la agenda y los registros de clientes, con manejo seguro de datos.",
+        en: "Built its custom Flutter app for scheduling and client records, with secure data handling.",
       },
     ],
     stack: ["Flutter", "Dart", "Operations"],
@@ -273,6 +218,7 @@ const coursework: Localised[] = [
   { es: "Gestión y Seguridad de Bases de Datos", en: "Database Management & Security" },
   { es: "Protección del Perímetro de Red — CCNA Security", en: "Network Perimeter Protection — CCNA Security" },
   { es: "Introducción a la Seguridad de Redes — Security+", en: "Introduction to Network Security — Security+" },
+  { es: "Invoke RE — Curso de introducción a Binary Ninja (IMBT)", en: "Invoke RE — Introduction to Binary Ninja Course (IMBT)" },
 ];
 
 function pick<T>(loc: { es: T; en: T }, lang: Lang): T {
