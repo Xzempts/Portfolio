@@ -102,12 +102,12 @@ const projects: Project[] = [
       "Wireshark",
     ],
     desc: {
-      es: "Competí con Wolvsec y ganamos el 1er puesto en la competición de MISEC, conectando con profesionales en conferencias como MISEC y DEFCON.",
-      en: "Competed with Wolvsec to win 1st place at the MISEC competition, connecting with professionals at conferences like MISEC and DEFCON.",
+      es: "Competí con Wolvsec y ganamos el 1er puesto en la CTF de MISEC, conectando con profesionales en conferencias como MISEC y DEFCON.",
+      en: "Competed with Wolvsec to win 1st place at the MISEC CTF, connecting with professionals at conferences like MISEC and DEFCON.",
     },
     details: {
-      es: "Como parte de Wolvsec conseguimos el primer puesto en la competición de MISEC gracias a un trabajo en equipo sólido y a la resolución de problemas bajo presión, cubriendo web, forense, redes y explotación. La comunidad también me llevó a conectar con profesionales del sector en conferencias como MISEC y DEFCON.",
-      en: "As part of Wolvsec, we took first place at the MISEC competition through strong teamwork and problem-solving under pressure, spanning web, forensics, networking, and exploitation challenges. The community also connected me with industry professionals at conferences like MISEC and DEFCON.",
+      es: "Como parte de Wolvsec conseguimos el primer puesto en la CTF de MISEC gracias a un trabajo en equipo sólido y a la resolución de problemas bajo presión, cubriendo web, forense, redes y explotación. La comunidad también me llevó a conectar con profesionales del sector en conferencias como MISEC y DEFCON.",
+      en: "As part of Wolvsec, we took first place at the MISEC CTF through strong teamwork and problem-solving under pressure, spanning web, forensics, networking, and exploitation challenges. The community also connected me with industry professionals at conferences like MISEC and DEFCON.",
     },
     media: ["/projects/wolvsec/cover.png"],
     highlights: ["metasploit", "burpsuite", "wireshark"],
@@ -147,25 +147,46 @@ const experiences: Array<{
   stack: string[];
 }> = [
   {
-    role: { es: "Fundador", en: "Founder" },
+    role: { es: "Investigación de seguridad en WinRAR", en: "WinRAR Security Research" },
+    company: "rar-lab.com",
+    period: { es: "2026", en: "2026" },
+    location: { es: "Remoto", en: "Remote" },
+    summary: {
+      es: "Cuatro problemas de seguridad divulgados de forma responsable a RARLAB, con acreditación pública por nombre en las notas de seguridad de WinRAR 7.30.",
+      en: "Four security issues responsibly disclosed to RARLAB, publicly credited by name in the WinRAR 7.30 security release notes.",
+    },
+    bullets: [
+      {
+        es: "Descubrí y divulgué de forma responsable cuatro problemas a RARLAB, incluido un crash de agotamiento de pila en UnRAR.dll (CVSS 4.0: 8.7, alto); construí una PoC.",
+        en: "Discovered and responsibly disclosed four issues to RARLAB, including an UnRAR.dll stack-exhaustion crash (CVSS 4.0: 8.7, High); built a PoC.",
+      },
+      {
+        es: "Acreditado por nombre en las notas de seguridad de WinRAR 7.30.",
+        en: "Credited by name in the WinRAR 7.30 security release notes.",
+      },
+    ],
+    stack: ["UnRAR.dll", "RARLAB", "Responsible Disclosure", "PoC"],
+  },
+  {
+    role: { es: "Desarrollador", en: "Developer" },
     company: "Dementia & Parkinson's Home Care",
     period: { es: "Ene 2022 — Presente", en: "Jan 2022 — Present" },
     location: { es: "Michigan", en: "Michigan" },
     summary: {
-      es: "Fundé una agencia de cuidado a domicilio no médica y construí el software que la hace funcionar.",
-      en: "Founded a non-medical home care agency and built the software that runs it.",
+      es: "Desarrollé la aplicación Flutter de la agencia y monté su base de datos backend.",
+      en: "Developed the agency's Flutter app and set up its backend database.",
     },
     bullets: [
       {
-        es: "Fundé una agencia de cuidado a domicilio no médica.",
-        en: "Founded a non-medical home-care agency.",
+        es: "Desarrollé una aplicación Flutter para la agenda y los registros de clientes.",
+        en: "Developed a Flutter app for scheduling and client records.",
       },
       {
-        es: "Construí su aplicación Flutter a medida para la agenda y los registros de clientes, con manejo seguro de datos.",
-        en: "Built its custom Flutter app for scheduling and client records, with secure data handling.",
+        es: "Monté la base de datos backend con Supabase, AWS y MongoDB.",
+        en: "Set up the backend database with Supabase, AWS, and MongoDB.",
       },
     ],
-    stack: ["Flutter", "Dart", "Operations"],
+    stack: ["Flutter", "Dart", "Supabase", "AWS", "MongoDB"],
   },
 ];
 
