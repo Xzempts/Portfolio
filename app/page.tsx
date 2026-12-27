@@ -148,7 +148,7 @@ const experiences: Array<{
 }> = [
   {
     role: { es: "Investigación de seguridad en WinRAR", en: "WinRAR Security Research" },
-    company: "rar-lab.com",
+    company: "rarlab.com",
     period: { es: "2026", en: "2026" },
     location: { es: "Remoto", en: "Remote" },
     summary: {
@@ -169,7 +169,7 @@ const experiences: Array<{
   },
   {
     role: { es: "Desarrollador", en: "Developer" },
-    company: "Dementia & Parkinson's Home Care",
+    company: "A2 Home Care",
     period: { es: "Ene 2022 — Presente", en: "Jan 2022 — Present" },
     location: { es: "Michigan", en: "Michigan" },
     summary: {
@@ -182,11 +182,11 @@ const experiences: Array<{
         en: "Developed a Flutter app for scheduling and client records.",
       },
       {
-        es: "Monté la base de datos backend con Supabase, AWS y MongoDB.",
-        en: "Set up the backend database with Supabase, AWS, and MongoDB.",
+        es: "Monté la base de datos backend con Supabase, Firebase, AWS y MongoDB.",
+        en: "Set up the backend database with Supabase, Firebase, AWS, and MongoDB.",
       },
     ],
-    stack: ["Flutter", "Dart", "Supabase", "AWS", "MongoDB"],
+    stack: ["Flutter", "Dart", "Supabase", "Firebase", "AWS", "MongoDB"],
   },
 ];
 
